@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://melodymatias18-ai.github.io/tfg.anime/sitemap.xml
