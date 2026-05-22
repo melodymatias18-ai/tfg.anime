@@ -1,0 +1,92 @@
+
+.contenido-foro {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   ESTRUCTURA DE PANELES (BLOQUES DE SECCIÓN ESTILO CATÁLOGO)
+   ========================================================================== */
+.seccion-bloque {
+    background: #ffffff;
+    border: 1px solid var(--gris-borde, #e2e8f0);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+}
+
+/* Panel de cabecera de la lista idéntico al de tu catálogo */
+.panel-lista-cabecera {
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--gris-borde, #e2e8f0);
+    background: #f7f9fb;
+}
+
+/* El estilo exacto de letra de tu marca */
+.valorar-titulo { 
+    margin: 0;
+    font-size: 20px; 
+    font-weight: 1000; 
+    font-style: italic; 
+    text-transform: uppercase;
+    color: var(--negro-texto, #1a202c);
+}
+
+/* Contenedor vertical de subforos */
+.lista-subforos {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==========================================================================
+   FILAS DE SUBFOROS (LIMPIAS, SIN ICONOS, ESTILO FILA-ANIME)
+   ========================================================================== */
+.tarjeta-subforo {
+    display: flex;
+    flex-direction: column;
+    padding: 14px 20px;
+    text-decoration: none;
+    border-bottom: 1px solid #f0f3f6;
+    background: #ffffff;
+    transition: background 0.15s ease;
+}
+
+/* Evita el doble borde en el último elemento del bloque */
+.tarjeta-subforo:last-child {
+    border-bottom: none;
+}
+
+/* Efecto hover interactivo al pasar el ratón */
+.tarjeta-subforo:hover {
+    background: #f7f9fc;
+}
+
+/* Contenedor de textos informativos */
+.info-subforo {
+    width: 100%;
+}
+
+/* Título del debate de la fila */
+.info-subforo h3 {
+    margin: 0 0 4px 0;
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: var(--negro-texto, #1a202c);
+    transition: color 0.15s ease;
+}
+
+/* Al pasar por encima de la fila, el título reacciona en azul */
+.tarjeta-subforo:hover .info-subforo h3 {
+    color: var(--azul, #1a7fd4);
+}
+
+/* Descripciones o resúmenes inferiores */
+.info-subforo p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--gris-texto, #718096);
+    line-height: 1.45;
+}

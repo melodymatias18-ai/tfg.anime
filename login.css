@@ -1,0 +1,93 @@
+/* PAGINA LOGIN */
+.pagina-acceso {
+  min-height: calc(100vh - 58px);
+  background: var(--fondo);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* CAJA ACCESO */
+.caja-acceso {
+  background: var(--blanco);
+  border: 1px solid var(--gris-borde);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  width: 100%;
+  max-width: 440px;
+  overflow: hidden;
+}
+
+/* PESTAÑAS */
+.pestanas { display: flex; }
+
+.pestana {
+  flex: 1;
+  padding: 1rem;
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 0.93rem;
+  cursor: pointer;
+  background: #f7f9fb;
+  color: var(--gris-texto);
+  border: none;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.pestana.activa { background: var(--blanco); color: var(--azul); border-bottom: 3px solid var(--azul); }
+
+/* INTERIOR */
+.acceso-interior { padding: 2rem; }
+
+/* LOGO */
+.acceso-logo { text-align: center; margin-bottom: 1.5rem; }
+
+.acceso-logo img { height: 100px; width: auto; }
+
+/* BOTON ENVIAR */
+.btn-enviar {
+  width: 100%;
+  padding: 12px;
+  background: var(--azul);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.18s;
+}
+
+.btn-enviar:hover { background: var(--azul-oscuro); }
+
+/* SEPARADOR */
+.separador {
+  text-align: center;
+  color: var(--gris-claro);
+  font-size: 0.83rem;
+  margin: 1rem 0;
+  position: relative;
+}
+
+.separador::before,
+.separador::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 38%;
+  height: 1px;
+  background: var(--gris-borde);
+}
+
+.separador::before { left: 0; }
+.separador::after  { right: 0; }
+
+/* TEXTO AYUDA */
+.texto-ayuda { text-align: center; font-size: 0.85rem; color: var(--gris-texto); }
+.texto-ayuda a { color: var(--azul); font-weight: 700; text-decoration: none; cursor: pointer; }
+.texto-ayuda a:hover { text-decoration: underline; }

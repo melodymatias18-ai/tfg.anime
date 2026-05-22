@@ -1,0 +1,197 @@
+/* =========================================================
+   ESTILOS CLAROS ORIGINALES - BASADO EN TU CAPTURA
+   ========================================================= */
+
+/* BUSCADOR */
+.zona-buscar {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.zona-buscar input {
+  flex: 1;
+  padding: 10px 16px;
+  border: 1.5px solid var(--gris-borde);
+  border-radius: 8px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.93rem;
+  outline: none;
+  background: #fff;
+  color: var(--negro-texto);
+  transition: border-color 0.18s;
+}
+
+.zona-buscar input:focus { border-color: var(--azul); }
+
+/* Caja desplegable de sugerencias de la API (Estilo Claro) */
+.resultados-flotantes {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: calc(100% - 160px); /* Alineado con el botón lateral */
+  background: #ffffff;
+  border: 1px solid var(--gris-borde);
+  border-radius: 8px;
+  z-index: 999;
+  max-height: 280px;
+  overflow-y: auto;
+  display: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.item-sugerencia {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f3f6;
+  transition: background 0.15s;
+}
+
+.item-sugerencia:hover { background: #f7f9fc; }
+.item-sugerencia img { width: 34px; height: 46px; object-fit: cover; border-radius: 4px; }
+.item-sugerencia p { font-size: 0.88rem; font-weight: 700; color: var(--negro-texto); }
+
+/* FILTROS ORIGINALES */
+.filtros {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.filtro {
+  padding: 5px 15px;
+  border: 1.5px solid var(--gris-borde);
+  border-radius: 20px;
+  background: #fff;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: 0.83rem;
+  color: var(--gris-texto);
+  transition: all 0.15s;
+}
+
+.filtro.activo,
+.filtro:hover { border-color: var(--azul); background: var(--azul); color: #fff; }
+
+/* Titulo/panel de titulo lista */
+.panel-lista {
+  background: var(--blanco);
+  border: 1px solid var(--gris-borde);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.panel-lista-cabecera {
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--gris-borde);
+  background: #f7f9fb;
+}
+
+.panel-lista-cabecera h3 { font-size: 20px; font-weight: 1000; }
+
+/* FILA ANIME DINÁMICA CLARA */
+.fila-anime {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 11px 16px;
+  border-bottom: 1px solid #f0f3f6;
+  transition: background 0.15s;
+}
+
+.fila-anime:last-child { border-bottom: none; }
+.fila-anime:hover { background: #f7f9fc; }
+
+.miniatura {
+  width: 40px;
+  height: 52px;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--gris-borde);
+  flex-shrink: 0;
+}
+
+.miniatura img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info-anime { flex: 1; }
+.info-anime h3 { font-size: 0.95rem; font-weight: 800; color: var(--negro-texto); }
+
+.badge-tipo {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #e4ecf4;
+  color: var(--azul);
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+/* ÁREA DE CONTROLES DE LA WATCHLIST */
+.controles-watchlist {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Selector de estado claro */
+.select-estado {
+  background: #ffffff;
+  color: var(--gris-texto);
+  border: 1px solid var(--gris-borde);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  outline: none;
+  cursor: pointer;
+}
+.select-estado:focus { border-color: var(--azul); }
+
+/* Control de episodios numérico */
+.control-episodios {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--gris-texto);
+  font-size: 0.82rem;
+}
+
+.control-episodios input {
+  width: 48px;
+  background: #ffffff;
+  color: var(--negro-texto);
+  border: 1px solid var(--gris-borde);
+  border-radius: 6px;
+  padding: 4px;
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  outline: none;
+}
+.control-episodios input:focus { border-color: var(--azul); }
+
+/* Botón papelera para borrar */
+.btn-eliminar-fila {
+  background: transparent;
+  color: #ef4444;
+  border: none;
+  font-size: 1.05rem;
+  cursor: pointer;
+  padding: 4px;
+  transition: transform 0.15s;
+}
+.btn-eliminar-fila:hover { transform: scale(1.15); }

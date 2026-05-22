@@ -1,0 +1,614 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700;800&display=swap');
+
+
+:root {
+  --azul: #1a7fd4;
+  --azul-oscuro: #1260a8;
+  --dorado: #f5c518;
+  --fondo: #f0f2f5;
+  --blanco: #ffffff;
+  --gris-borde: #dde3ea;
+  --gris-texto: #5a6a7e;
+  --gris-claro: #8a9bae;
+  --cabecera-fondo: #1e2327;
+  --cabecera-borde: #2e3640;
+  --negro-texto: #1a1a2e;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--fondo);
+  color: var(--negro-texto);
+  min-height: 100vh;
+  font-size: 15px;
+}
+
+/* Cabecera de toda la página */
+.cabecera {
+  background: var(--cabecera-fondo);
+  height: 58px;
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  border-bottom: 1px solid var(--cabecera-borde);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.35);
+}
+
+.logo img {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+
+.menu-nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+  justify-content: center
+
+}
+
+.menu-nav a {
+  color: #c8d6e5;
+  text-decoration: none;
+  padding: 6px 13px;
+  border-radius: 5px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: color 0.15s, background 0.15s;
+  white-space: nowrap;
+}
+
+.menu-nav a:hover  { color: var(--blanco); background: rgba(255,255,255,0.07); }
+.menu-nav a.activo { color: var(--dorado); }
+
+
+.buscador-cabecera {
+  width: 100%;
+  max-width: 320px;
+  position: relative;
+  margin-left: auto;   
+}
+
+.buscador-cabecera input {
+  width: 100%;
+  background: #2e3640;
+  border: 1px solid #3d4852;
+  border-radius: 20px; 
+  padding: 7px 14px 7px 34px;
+  color: #fff;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.85rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.buscador-cabecera input::placeholder { color: var(--blanco); }
+.buscador-cabecera input:focus { border-color: var(--azul); }
+
+.buscador-cabecera .lupa {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7a8d;
+  font-size: 0.9rem;
+  pointer-events: none;
+}
+
+.acciones-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn-entrar {
+  background: var(--azul);
+  color: #fff;
+  border: none;
+  padding: 7px 15px;
+  border-radius: 20px; 
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 0.8rem;
+  cursor: pointer;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: background 0.18s;
+}
+
+.btn-entrar:hover { background: var(--azul-oscuro); }
+
+/*Contenido de la página*/
+.contenido {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* Titulos de cada sección */
+.titulo-seccion {
+  font-family: 'Bangers', cursive;
+  font-size: 1.55rem;
+  color: var(--negro-texto);
+  letter-spacing: 1px;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.titulo-seccion::after {
+  content: '';
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(to right, var(--gris-borde), transparent);
+}
+
+/* Botones */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 20px;
+  border-radius: 8px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 0.88rem;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.btn:active { transform: scale(0.97); }
+.btn-azul   { background: var(--azul); color: #fff; }
+.btn-azul:hover { background: var(--azul-oscuro); }
+.btn-oro     { background: var(--dorado); color: #1a1a2e; }
+.btn-oro:hover  { background: var(--dorado); }
+.btn-borde  { background: transparent; color: var(--azul); border: 1.5px solid var(--azul); }
+.btn-borde:hover { background: rgba(26,127,212,0.08); }
+
+.btn-azul {
+    display: inline-flex;
+    background: #1a7fd4;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 16px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: background 0.15s ease;
+    margin-left: auto; 
+    order: 2; 
+}
+
+.btn-azul:hover {
+    background: #0f3c6d;
+}
+
+/* Etiqutas*/
+.etiqueta {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.etiqueta-azul  { background: #dbeeff; color: #0f5a9e; }
+.etiqueta-oro   { background: #fff3cd; color: #856404; }
+.etiqueta-verde { background: #d1f2e0; color: #145c2e; }
+.etiqueta-roja  { background: #fde8e8; color: #922b2b; }
+
+/*Forma para las arjetas de los trailers*/
+/* Posicionamiento del botón sobre la imagen */
+.trailer-cover {
+    position: relative;
+}
+
+.play-btn-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border: 1px solid rgba(255,255,255,0.5);
+    transition: background 0.2s;
+}
+
+/* Efecto al pasar el ratón */
+.tarjeta-anime:hover .play-btn-overlay {
+    background: rgba(26, 127, 212, 0.9); /* Cambia al color azul de tu web */
+}
+
+
+/* Formulario de iniciar sesión */
+.campo { margin-bottom: 1rem; }
+
+.campo label {
+  display: block;
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+  color: var(--gris-texto);
+}
+
+.campo input,
+.campo textarea,
+.campo select {
+  width: 100%;
+  padding: 9px 13px;
+  border: 1.5px solid var(--gris-borde);
+  border-radius: 8px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.93rem;
+  color: var(--negro-texto);
+  background: var(--blanco);
+  outline: none;
+  transition: border-color 0.18s;
+}
+
+.campo input:focus,
+.campo textarea:focus,
+.campo select:focus {
+  border-color: var(--azul);
+  box-shadow: 0 0 0 3px rgba(26,127,212,0.10);
+}
+
+/* Avisos de errores */
+.aviso {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+  display: none;
+}
+
+.aviso-error { background: #fde8e8; border: 1px solid #f5c6cb; color: #7a1c1c; }
+.aviso-ok    { background: #d1f2e0; border: 1px solid #b2dfcc; color: #14532d; }
+
+/*Estilos fichas de los subforos*/
+
+.ficha-anime-contenedor {
+    display: flex;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    gap: 24px;
+    align-items: flex-start;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.ficha-poster {
+    flex-shrink: 0;
+    width: 150px;
+    height: 215px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    background-color: #f7fafc; 
+}
+
+.ficha-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.ficha-info {
+    display: flex;
+    flex-direction: column;
+}
+.ficha-info h2 {
+    font-size: 1.6rem;
+    color: #2d3748;
+    margin: 0 0 6px 0;
+    font-weight: 700;
+}
+.anime-subtitulo {
+    font-size: 1rem;
+    color: #0076ff; 
+    margin: 0 0 12px 0;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.anime-sinopsis {
+    font-size: 0.95rem;
+    color: #4a5568;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/*Estilo fichas subforoa página principal*/
+.card {
+    background: #1a1a1a;
+    border-radius: 15px;
+    width: 300px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+    color: white;
+}
+
+.btn-guardar {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Pie de página*/
+.pie {
+  background: var(--cabecera-borde); 
+  color: var(--blanco);
+  padding: 2.5rem 1.5rem 1.5rem 1.5rem;
+  margin-top: 4rem;
+  border-top: 1px solid var(--gris-borde);
+  width: 100%;
+}
+
+.pie-columnas {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  padding-bottom: 2.5rem;
+}
+
+
+.pie-logo {
+  max-width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;        
+}
+
+
+.pie-logo img {
+  height: 100px !important;   
+  width: auto !important;    
+  object-fit: contain;
+  display: block;
+}
+/*Para centrar las secciones del pie de página*/
+.pie-columnas > div:not(.pie-logo) {
+  min-width: 140px;
+  gap: 4.5rem;
+}
+.pie-columnas > div:nth-child(2) {
+  margin-left: auto; 
+}
+.pie-columnas > div:nth-child(4) {
+  margin-right: auto; 
+}
+
+.pie h4 {
+  font-family: 'Bangers', cursive;
+  font-size: 1.1rem;
+  color: var(--dorado);      
+  margin-bottom: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.pie a {
+  display: block;
+  color: var(--blanco);
+  text-decoration: none;
+  margin-bottom: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: color 0.15s ease;
+}
+
+.pie-redes .iconos-redes {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pie-derechos {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--gris-borde); 
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--blanco);
+}
+/*
+
+/* ── Responsive para el móvil── */
+@media (max-width: 768px) {
+  .pie-columnas {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2.5rem;
+  }
+  
+  .pie-columnas > div:nth-child(2),
+  .pie-columnas > div:nth-child(4) {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .pie-logo {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+/* ── Ajustes para la Cabecera en Móvil ── */
+@media (max-width: 768px) {
+    .cabecera {
+        height: auto; /* Dejamos que la cabecera crezca si hace falta */
+        flex-wrap: wrap; /* Permitimos que los elementos bajen a la siguiente fila */
+        padding: 10px;
+        justify-content: space-between;
+    }
+
+    .menu-nav {
+        position: static; /* Quitamos el absolute que centraba todo */
+        transform: none;
+        order: 3; /* Ponemos el menú debajo de todo */
+        width: 100%;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #3d4852;
+    }
+
+    .buscador-cabecera {
+        max-width: 100%;
+        margin-right: 0;
+        order: 2;
+    }
+
+    .logo img {
+        height: 50px; /* Reducimos el logo para ahorrar espacio */
+    }
+
+    .acciones-cabecera {
+        order: 1;
+    }
+}
+
+
+
+
+/* Bloque del comentario padre */
+.bloque-comentario {
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+}
+
+/* Sangría para que se vea que es una respuesta */
+.es-respuesta {
+    margin-left: 50px !important; 
+    border-left: 5px solid #0056b3; /* Línea azul lateral */
+    background-color: #f8f9fa;
+}
+
+/* Estilo de la caja de respuesta interna */
+.caja-respuesta {
+    margin-top: 10px;
+    padding: 10px;
+    border-top: 1px solid #eee;
+}
+
+.caja-respuesta textarea {
+    width: 100%;
+    height: 60px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+/* Botones con tu estilo azul */
+.botones-accion {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 5px;
+}
+
+.btn-publicar {
+    background-color: #0056b3; /* Color azul de tu web */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-cancelar {
+    background-color: transparent;
+    border: 1px solid #ccc;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Estilo unificado para los botones de "Responder" */
+.btn-responder {
+    background-color: #0056b3; /* El mismo azul de tu botón principal */
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 5px;
+    transition: background 0.3s;
+}
+
+.btn-responder:hover {
+    background-color: #004494; /* Un azul un poco más oscuro al pasar el ratón */
+}
+
+
+.btn-borrar {
+    background-color: #dc3545; /* Rojo */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin-left: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 11px;
+}
+.btn-borrar:hover {
+    background-color: #a71d2a;
+}

@@ -1,0 +1,165 @@
+
+
+.contenedor-hilos {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   BARRA SUPERIOR OSCURA
+   ========================================================================== */
+.barra-oscura {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+
+.btn-azul-redondo {
+    background-color: #1a60a3; /* Azul del botón */
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 700;
+    padding: 10px 24px;
+    border-radius: 20px;
+    transition: background-color 0.15s;
+}
+
+.btn-azul-redondo:hover {
+    background-color: #124d85;
+}
+
+/* ==========================================================================
+   CAJA DE PUBLICACIÓN BLANCA LINDERA (SIN DIVISIONES INTERNAS)
+   ========================================================================== */
+.caja-blanca {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 24px 24px 20px 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+}
+
+.texto-cabecera {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 14px;
+}
+
+.zona-texto textarea {
+    width: 100%;
+    height: 130px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 14px 16px;
+    resize: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: #2d3748;
+    background: #ffffff;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+
+.zona-texto textarea:focus {
+    border-color: #1a60a3;
+}
+
+.zona-texto textarea::placeholder {
+    color: #a0aec0;
+}
+
+.zona-botones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.contador {
+    font-size: 0.88rem;
+    color: #718096;
+    font-weight: 500;
+}
+
+.botones-derecha {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-cancelar {
+    background: #ffffff;
+    color: #1a60a3;
+    border: 1.5px solid #1a60a3;
+    padding: 9px 24px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.btn-cancelar:hover {
+    background-color: #f7fafc;
+}
+
+.btn-publicar {
+    background: #1a60a3;
+    color: #ffffff;
+    border: none;
+    padding: 11px 26px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.btn-publicar:hover {
+    background-color: #124d85;
+}
+
+.lista-comentarios {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.bloque-comentario {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.01);
+}
+
+.meta-comentario {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 0.88rem;
+}
+
+.nombre-usuario {
+    font-weight: 700;
+    color: #1a60a3;
+}
+
+.fecha-comentario {
+    color: #a0aec0;
+}
+
+.cuerpo-comentario {
+    font-size: 0.95rem;
+    color: #2d3748;
+    line-height: 1.5;
+    margin: 0;
+    word-break: break-word;
+}

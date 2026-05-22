@@ -1,0 +1,252 @@
+/* ==========================================================================
+   ESTRUCTURA PRINCIPAL (COLUMNA PRINCIPAL + LATERAL)
+   ========================================================================== */
+.contenido {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 15px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #2d3748;
+    -webkit-font-smoothing: antialiased;
+}
+
+.titulo-seccion {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 25px;
+    letter-spacing: -0.5px;
+}
+
+/* Usando exactamente los mismos selectores de tu estructura */
+.valorar-titulo h3 { 
+    font-size: 20px;
+    font-weight: 700;
+    color: #4a5568;
+    margin-bottom: 12px;
+    padding-left: 4px;
+    letter-spacing: -0.3px;
+} 
+
+/* Rejilla para dividir el diseño en dos columnas */
+.valoraciones {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Más ancho a la izquierda, estrecho a la derecha */
+    gap: 30px;
+    align-items: start;
+}
+
+/* Bloques contenedores comunes */
+.valorar, .panel-lateral {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.01);
+}
+
+.valorar-titulo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Panel Lateral de Información y Filtros */
+.panel-lateral h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.panel-lateral p {
+    font-size: 0.9rem;
+    color: #4a5568;
+    line-height: 1.5;
+    margin: 0 0 12px 0;
+}
+
+/* Selectores de menú desplegable generales */
+.panel-lateral select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4a5568;
+    outline: none;
+    cursor: pointer;
+}
+
+/* Botón azul genérico adaptado */
+.btn-azul {
+    display: inline-flex;
+    background: #1a7fd4;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 16px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: background 0.15s ease;
+}
+
+.btn-azul:hover {
+    background: #0f3c6d;
+}
+
+/* ==========================================================================
+   EL BUSCADOR PREDICTIVO (ESTILO EXACTO DE TU CAPTURA DE PANTALLA)
+   ========================================================================== */
+.buscador-estilo-catalogo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px; /* Bordes curvados idénticos */
+    padding: 12px 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.lupa-purpura {
+    margin-right: 12px;
+    color: #805ad5; /* Tono lila/púrpura de la captura original */
+    font-size: 1.1rem;
+    user-select: none;
+}
+
+.buscador-estilo-catalogo input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: #4a5568;
+    background: transparent;
+}
+
+/* Marcador de posición */
+.buscador-estilo-catalogo input::placeholder {
+    color: #a0aec0;
+    font-weight: 400;
+}
+
+/* Lista flotante de animes encontrados */
+.sugerencias-lista {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-top: 6px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    z-index: 30;
+    display: none;
+}
+
+.sugerencias-lista div {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f1f5f9;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.sugerencias-lista div:hover {
+    background: #f8fafc;
+    color: #1a7fd4;
+}
+
+/* ==========================================================================
+   BLOQUE DINÁMICO DE LÍNEAS (BOCETO A MANO)
+   ========================================================================== */
+.lista-lineas {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.fila-linea {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed #e2e8f0;
+}
+
+.txt-nombre {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.star-boceto {
+    font-size: 1.25rem;
+    color: #cbd5e1;
+    margin-left: 2px;
+}
+
+.star-boceto.llena {
+    color: #4a5568; /* Estrellas oscuras estilo grafito */
+}
+
+/* Formulario rápido intermedio */
+.voto-rapido {
+    background: #f7fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 25px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.voto-rapido span {
+    font-weight: 700;
+    color: #1a7fd4;
+    font-size: 0.9rem;
+}
+
+.voto-rapido select, .voto-rapido input {
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.85rem;
+}
+
+.voto-rapido input {
+    flex: 1;
+}
+
+.voto-rapido button {
+    background: #1a7fd4;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   ADAPTABILIDAD RESPONSIVE (MÓVILES)
+   ========================================================================== */
+@media (max-width: 850px) {
+    .valoraciones {
+        grid-template-columns: 1fr; /* Pasa a una sola columna si la pantalla encoge */
+    }
+}

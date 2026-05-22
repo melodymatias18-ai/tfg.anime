@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>FriKing - Valoraciones</title>
+  <link rel="stylesheet" href="../css/global.css" >
+  <link rel="stylesheet" href="../css/valoraciones.css" >
+</head>
+<body>
+
+  <header class="cabecera">
+    <a href="index.html" class="logo">
+      <img src="../imagenes/logo.png" alt="FriKing" >
+    </a>
+    <div class="buscador-cabecera">
+      <span class="lupa">🔍</span>
+      <input type="text" placeholder="Buscar anime..." >
+    </div>
+    <nav class="menu-nav">
+      <a href="index.html">Inicio</a>
+      <a href="animes.html">Animes</a>
+      <a href="valoraciones.html" class="activo">Valoraciones</a>
+      <a href="foro.html">Foro</a>
+    </nav>
+    <div class="acciones-cabecera" id="acciones-cabecera">
+      <a href="login.html" class="btn-entrar">Login</a>
+    </div>
+  </header>
+ <div class="contenido">
+    <h2 class="titulo-seccion "> Mis Valoraciones</h2>
+
+    <div class="valoraciones">
+
+      <div>
+        <div class="valorar">
+          <h3 class="valorar-titulo">Mis valoraciones</h3>
+
+          <div class="buscador-estilo-catalogo">
+            <span class="lupa-purpura">🔍</span>
+            <input type="text" id="input-buscar" placeholder="Buscar anime o película..." autocomplete="off" />
+            <div id="desplegable-sugerencias" class="sugerencias-lista"></div>
+          </div>
+
+          <div id="formulario-rapido" class="voto-rapido" style="display: none;">
+            <span id="voto-titulo">Anime Seleccionado</span>
+            <select id="voto-nota">
+              <option value="5"> ★★★★★</option>
+              <option value="4">★★★★</option>
+              <option value="3">★★★</option>
+              <option value="2"> ★★</option>
+              <option value="1">★</option>
+            </select>
+            <input type="text" id="voto-resena" placeholder="Escribe una breve reseña (opcional)..." />
+            <button onclick="guardarValoracion()">Guardar</button>
+            <input type="hidden" id="voto-id" />
+          </div>
+
+          <div class="lista-lineas" id="tabla-lineas-personales">
+            </div>
+
+        </div>
+      </div>
+
+      <div>
+        <div class="panel-lateral">
+          <h4>Filtrar</h4>
+          <p>Ordenar por valoración</p>
+          <select id="filtro-nota" onchange="actualizarFiltroTabla()">
+            <option value="todas">Todas las valoraciones</option>
+            <option value="5">5 estrellas ★★★★★</option>
+            <option value="4">4 estrellas ★★★★</option>
+            <option value="3">3 estrellas ★★★</option>
+          </select>
+        </div>
+        <div class="panel-lateral">
+          <h4>¿Cómo funciona?</h4>
+          <p>Valora las series y películas que hayas visto. Haz clic en las estrellas para puntuar del 1 al 5.</p>
+          <a href="login.html" class="btn btn-azul" style="margin-top:1rem; width:100%; justify-content:center;">Acceder para valorar</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="pie">
+    <div class="pie-columnas">
+      <div class="pie-logo">
+        <img src="../imagenes/logo.png" alt="FriKing" >
+        <p>Tu comunidad de referencia para el mundo del anime.</p>
+      </div>
+
+      <div>
+        <h4>Navegación</h4>
+        <a href="animes.html">Animes</a>
+        <a href="valoraciones.html">Valoraciones</a>
+        <a href="foro.html">Foro</a>
+      </div>
+
+      <div>
+        <h4>Cuenta</h4>
+        <a href="login.html">Iniciar sesión</a>
+        <a href="login.html#registro">Registrarse</a>
+      </div>
+
+      <div class="pie-redes">
+        <h4>Redes Sociales</h4>
+        <div class="iconos-redes">
+          <a href="#" class="red-enlace" title="Instagram">📸 Instagram</a>
+          <a href="#" class="red-enlace" title="TikTok">🎵 TikTok</a>
+          <a href="#" class="red-enlace" title="Twitter / X">🐦 Twitter / X</a>
+        </div>
+      </div>
+    </div> 
+    <div class="pie-derechos">© 2026 FriKing · Melody Matías Plácido</div>
+  </footer>
+<script src="../js/global.js"></script>
+<script src="../js/valoraciones.js"></script>
+</body>
+</html>
